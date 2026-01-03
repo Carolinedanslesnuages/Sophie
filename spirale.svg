@@ -2,4 +2,5 @@
 <rect x="-174" y="-110" width="245" height="168" fill="#ffffff"/>
 <rect x="0" y="0" width="1" height="1" fill="hsl(8,62%,74%)" stroke="#ffffff" stroke-width="0.5"/>
 <line x1="1" y1="0" x2="2" y2="0" stroke="hsl(37,45%,52%)" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="2" y1="0" x2="2" y2="1" stroke="hsl(37,45%,52%)" stroke-width="0.6" stroke-linecap="round"/>
 </svg>
