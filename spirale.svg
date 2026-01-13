@@ -8,4 +8,5 @@
 <rect x="2" y="-2" width="8" height="8" fill="hsl(153,62%,74%)" stroke="#ffffff" stroke-width="0.5"/>
 <line x1="-3" y1="-15" x2="10" y2="-15" stroke="hsl(182,45%,52%)" stroke-width="0.6" stroke-linecap="round"/>
 <line x1="10" y1="-15" x2="10" y2="-2" stroke="hsl(182,45%,52%)" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="10" y1="-2" x2="-3" y2="-2" stroke="hsl(182,45%,52%)" stroke-width="0.6" stroke-linecap="round"/>
 </svg>
