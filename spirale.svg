@@ -9,4 +9,5 @@
 <rect x="-3" y="-15" width="13" height="13" fill="hsl(182,62%,74%)" stroke="#ffffff" stroke-width="0.5"/>
 <rect x="-24" y="-15" width="21" height="21" fill="hsl(211,62%,74%)" stroke="#ffffff" stroke-width="0.5"/>
 <line x1="-24" y1="6" x2="10" y2="6" stroke="hsl(240,45%,52%)" stroke-width="0.6" stroke-linecap="round"/>
+<line x1="10" y1="6" x2="10" y2="40" stroke="hsl(240,45%,52%)" stroke-width="0.6" stroke-linecap="round"/>
 </svg>
