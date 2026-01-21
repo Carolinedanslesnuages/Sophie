@@ -12,6 +12,6 @@
 <rect x="10" y="-15" width="55" height="55" fill="hsl(269,62%,74%)" stroke="#ffffff" stroke-width="0.5"/>
 <rect x="-24" y="-104" width="89" height="89" fill="hsl(298,62%,74%)" stroke="#ffffff" stroke-width="0.5"/>
 <rect x="-168" y="-104" width="144" height="144" fill="hsl(327,62%,74%)" stroke="#ffffff" stroke-width="0.5"/>
-<polyline points="0.000,0.000 0.293,0.707 1.000,1.000" fill="none" stroke="#2a2438" stroke-opacity="0.28" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="0.000,0.000 0.293,0.707 1.000,1.000" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.000,0.000 0.293,0.707 1.000,1.000 1.707,0.707" fill="none" stroke="#2a2438" stroke-opacity="0.28" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.000,0.000 0.293,0.707 1.000,1.000 1.707,0.707" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
